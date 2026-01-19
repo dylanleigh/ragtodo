@@ -1,0 +1,7 @@
+(A) Fix Urgent Thing
+(B) Less Urgent Thing
+(C) Fix Shelf
+(D) Electricity Bill @PC rec:+1m due:2025-12-12 t:2024-12-12
+(E) Water Bill       @PC rec:+3m due:2025-12-12 t:2024-12-12
+(F) Internet Bill    @PC rec:+1m due:2025-12-12 t:2024-12-12
+

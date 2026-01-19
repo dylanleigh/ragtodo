@@ -1,0 +1,24 @@
+
+(A) Take Pills       @AM rec:1d due:2025-12-12 t:2024-12-12
+(B) Brush Teeth      @AM rec:1d due:2025-12-12 t:2024-12-12
+(C) Feed Pets Morning @AM rec:1d due:2025-12-12 t:2024-12-12
+
+(C) Do laundry       @PM rec:2d due:2025-12-12 t:2024-12-12
+(D) Do dishes        @PM rec:1d due:2025-12-12 t:2024-12-12
+(D) Electricity Bill @PM rec:+1m due:2025-12-12 t:2024-12-12
+(E) Check emails     @PM rec:1d due:2025-12-12 t:2024-12-12
+(E) Exercise         @PM rec:1d due:2025-12-12 t:2024-12-12
+(E) Water Bill       @PM rec:+3m due:2025-12-12 t:2024-12-12
+(F) Bulk Cooking     @PM rec:2d due:2025-12-12 t:2024-12-12
+(F) Clean Kitchen    @PM rec:2d due:2025-12-12 t:2024-12-12
+(F) Internet Bill    @PM rec:+1m due:2025-12-12 t:2024-12-12
+(G) Clean Bathroom   @PM rec:2d due:2025-12-12 t:2024-12-12
+(G) Water Plants     @PM rec:2d due:2025-12-12 t:2024-12-12
+(H) Music Practice   @PM rec:1d due:2025-12-12 t:2024-12-12
+(K) Clean Bedroom    @PM rec:1w due:2025-12-12 t:2024-12-12
+(L) Clean Lounge     @PM rec:2w due:2025-12-12 t:2024-12-12
+
+(B) Brush Teeth      @Bed rec:1d due:2025-12-12 t:2024-12-12
+(C) Feed Pets Evening @Bed rec:1d due:2025-12-12 t:2024-12-12
+(D) Put Phone on Charge @Bed rec:1d due:2025-12-12 t:2024-12-12
+(F) Moisturizer      @Bed rec:1d due:2025-12-12 t:2024-12-12
