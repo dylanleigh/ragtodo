@@ -3,9 +3,8 @@
 '''
 RAGtodo: The todo.txt and todo.list compatible sequel to rastodo.
 
-RAGtodo parses a todo.list file and displays a sorted,
-colour-highlighted task list on standard output. When run with
-subcommands (add, do, defer, etc) it can also modify the list.
+RAGtodo parses a todo.txt file and displays a sorted,
+colour-highlighted task list on standard output.
 '''
 
 # Like the original, this is made to be a single file with no dependencies
@@ -14,8 +13,7 @@ subcommands (add, do, defer, etc) it can also modify the list.
 # with MicroPython / CircuitPython.
 
 # Unlike the original, it now supports configuration in a separate
-# file, and uses a defacto standard format (todo.txt, extended with
-# todo.list).
+# file, and uses a defacto standard format (todo.txt, extended with todo.list).
 
 # The name comes from the Red-Amber-Green task colouring.
 
@@ -695,4 +693,14 @@ if __name__ == '__main__':
         case 'columns' | 'col':
 
            # TODO one filter for each column listing
+           ...
+
+        case 'edit' :
+
+           # TODO
+           ...
+
+        case 'watch' :
+
+           # TODO keep running and poll file mod time change
            ...

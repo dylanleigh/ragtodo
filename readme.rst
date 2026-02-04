@@ -26,7 +26,7 @@ format).
 
 RAGtodo is named for the default traffic-light colour scheme it uses to
 highlight items by urgency - overdue items are Red, items due soon are
-Amber,Yellow, and future items are Green. It's also a bit rough and dirty.
+Amber/Yellow, and future items are Green. It's also a bit rough and dirty.
 
 Features (not all implemented yet):
 
@@ -224,8 +224,4 @@ TODO Subcommands
 Not implemented yet:
 
     - Columns (col)
-    - Do
-    - Postpone (defer)
-    - Add
-    - Remove (rm)
-    - Modify (mod)
+    - Watch (wait and refresh display on file change)
