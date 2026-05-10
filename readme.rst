@@ -4,7 +4,7 @@ RAGtodo
 
 The todo.txt compatible sequel to Rastodo.
 
-.. note::
+NOTE::
 
    This software is used by the author as a todo-dashboard, but is still in an
    early stage and incomplete.
@@ -72,7 +72,7 @@ there so you can edit it as you wish::
 
    python3 ragtodo.py --writedefaultconfig ~/.config/ragtodorc
 
-.. note::
+NOTE::
 
    This software is used by the author as a todo-dashboard,
    but is still in an early stage and incomplete.
